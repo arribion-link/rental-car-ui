@@ -1,0 +1,56 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(32, 32, 32, 0.87);
+  background-color: #f6f1f1;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body{
+  font-family: monospace;
+}
+
+/* HEADER SECTION */
+header{
+  background-color: white;
+  margin: 2em;
+  display: flex;
+  justify-content: space-between;
+  padding: 1em;
+  border-radius: 20px;
+  align-items: center;
+  position: relative;
+}
+
+header nav ul {
+  display: flex;
+  gap: 2em;
+  list-style-type: none;
+}
+
+.auth-btn-container{
+  display: flex;
+  gap: 1em;
+}
+
+/* HERO */
+.hero-background-container{
+  background-image: url(./assets/car-1.jpg);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  height: 100vh;
+}
