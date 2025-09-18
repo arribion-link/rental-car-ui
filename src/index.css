@@ -23,6 +23,11 @@ body{
   font-family: monospace;
 }
 
+section{
+  margin: 5em 1em;
+  min-height: 50vh;
+}
+
 /* HEADER SECTION */
 header{
   background-color: white;
@@ -53,4 +58,35 @@ header nav ul {
   background-size: cover;
   background-repeat: no-repeat;
   height: 100vh;
+}
+
+/* SERVICES SECTION */
+.services-container{
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  justify-content: center;
+  gap: 2em;
+}
+.services-card{
+  padding: 1em;
+  background-color: rgb(76, 128, 138);
+  border-radius: 10px;
+  max-width: 500px;
+  box-shadow: 1px 1px 25em -5em gray;
+}
+
+
+
+/* WHY USE */
+.our-speciality-container{
+  display: flex;
+  gap: 2em;
+  justify-content: center;
+}
+
+/* FOOTER */
+footer{
+  background-color: rgb(49, 99, 142);
+  color: black;
+  min-height: 60vh;
 }
